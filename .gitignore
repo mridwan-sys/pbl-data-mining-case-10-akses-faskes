@@ -1,0 +1,43 @@
+# Dataset tidak disetor ke repositori ini. Lihat README.md.
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.db
+*.sqlite
+*.sqlite3
+*.json.gz
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.rar
+data/
+dataset/
+raw/
+interim/
+
+# Pengecualian: contoh berkas konfigurasi boleh disetor
+!contoh-konfigurasi.json
+
+# Kredensial
+.env
+*.key
+*.pem
+credentials*.json
+token*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Sistem
+.DS_Store
+Thumbs.db
+desktop.ini
